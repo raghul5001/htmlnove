@@ -1,0 +1,14 @@
+.navss{
+    display: flex;
+    justify-content: space-around;
+    background-color: wheat;
+}
+
+.sidessss{
+    display: flex;
+    flex-direction: column;
+    background: cadetblue;
+    height: 509px;
+    justify-content: space-around;
+    width: 145px;
+}
